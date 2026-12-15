@@ -65,6 +65,10 @@
     }
   }
 
+  .c-pagination__link {
+    width: auto;
+  }
+
   &__link#{&}__link--active,
   .c-pagination__link.c-pagination__item--is-active {
     background: $color-primary-500;
@@ -80,6 +84,12 @@
   }
 
   &__control.c-button {
+    --c-button-icon-offset: 0;
+
+    &:has(.c-button__label-icon) {
+      padding: 0.625rem;
+    }
+
     .c-button__label {
       display: flex;
       align-items: center;
